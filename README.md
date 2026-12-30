@@ -75,4 +75,4 @@ Source: `model.js` (physics, synthetic readings and inference), `app.js` (UI, ca
 
 ## Acknowledgement
 
-Part of Nabin Pandey's Digital Physics Laboratory collection. I designed this educational project with AI-assisted development from OpenAI ChatGPT, drawing on the Nabin Physics Tutor and Nabin Scientific Analysis workflows. The software is an original implementation for learning; the cited resources inform methods and concepts, not interface replication. Independent classroom evaluation and physical apparatus calibration are future work.
+Part of my virtual physics laboratory collection. I used ChatGPT to help develop the simulation, code and documentation. The software is an original implementation for learning; the cited resources inform methods and concepts, not interface replication. Independent classroom evaluation and physical apparatus calibration are future work.
